@@ -1,3 +1,5 @@
+List of playable vanguards
+
 <table>
 <thead>
 <tr>

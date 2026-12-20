@@ -1,0 +1,12 @@
+site_name: Rivals Characters
+site_url: https://mahathio.github.co/Rivals-Characters/
+repo_url: https://github.com/mahathio/Rivals-Characters
+repo_name: mahathio/Rivals-Characters
+
+nav:
+  - Home: index.md
+  - Vanguards: vanguards.md
+  - Duelists: duelists.md
+  - Strategists: strategists.md
+
+theme: material

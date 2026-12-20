@@ -6,6 +6,7 @@ repo_name: mahathio/Rivals-Characters
 nav:
   - Home: index.md
   - Characters: characters.md
+  - Universes: universes.md
 
 theme:
   name: simple-blog

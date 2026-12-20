@@ -5,8 +5,8 @@ repo_name: mahathio/Rivals-Characters
 
 nav:
   - Home: index.md
-  - Vanguards: vanguards.md
-  - Duelists: duelists.md
-  - Strategists: strategists.md
+  - Characters: characters.md
 
-theme: material
+theme: simple-blog
+
+color_mode: dark

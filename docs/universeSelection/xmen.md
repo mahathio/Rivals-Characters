@@ -85,3 +85,47 @@
 </tr>
 </tbody>
 </table>
+
+<table>
+<thead>
+<tr>
+<th>Jubilee</th>
+<th>Magneto</th>
+</tr>
+</thead>
+<tr>
+<td>Jubliation Lee</td>
+<td>Erik Lehnsherr</td>
+</tr>
+<tr>
+<td>Strategist</td>
+<td>Vanguard</td>
+</tr>
+<tr>
+<td><img src="../../images/jubilee.png" alt="Jubilee Screenshot" width="500"></td>
+<td><img src="../../images/magneto.png" alt="Magneto Screenshot" width="500"></td>
+</tr>
+</tbody>
+</table>
+
+<table>
+<thead>
+<tr>
+<th>Psylocke</th>
+<th>Magik</th>
+</tr>
+</thead>
+<tr>
+<td>Sai</td>
+<td>Illyana Rasputin</td>
+</tr>
+<tr>
+<td>Duelist</td>
+<td>Duelist</td>
+</tr>
+<tr>
+<td><img src="../../images/psylocke.png" alt="Psylocke Screenshot" width="500"></td>
+<td><img src="../../images/magik.png" alt="Magik Screenshot" width="500"></td>
+</tr>
+</tbody>
+</table>

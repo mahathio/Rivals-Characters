@@ -10,3 +10,5 @@ nav:
 
 theme:
   name: simple-blog
+  favicon: images/img_rivals.png
+  logo: images/img_rivals.png

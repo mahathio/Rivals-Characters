@@ -35,3 +35,21 @@ List of playable duelists
 </tr>
 </tbody>
 </table>
+
+<table>
+<thead>
+<tr>
+<th>Psylocke</th>
+<th>Magik</th>
+</tr>
+</thead>
+<tr>
+<td>Sai</td>
+<td>Illyana Rasputin</td>
+</tr>
+<tr>
+<td><img src="../images/psylocke.png" alt="Psylocke Screenshot" width="500"></td>
+<td><img src="../images/magik.png" alt="Magik Screenshot" width="500"></td>
+</tr>
+</tbody>
+</table>

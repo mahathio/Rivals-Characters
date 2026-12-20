@@ -1,5 +1,3 @@
 # Welcome to the Rivals Character Directory!
 
-Find your way to the left side of the screen to see which category of characters you're looking for.
-
-[Vanguards](vanguards.md)
+Find your way to the top of the page to select what you're looking for.

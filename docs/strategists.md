@@ -3,17 +3,17 @@ List of playable strategists
 <table>
 <thead>
 <tr>
-<th>Cyclops</th>
-<th>Storm</th>
+<th>Gambit</th>
+<th>Jubilee</th>
 </tr>
 </thead>
 <tr>
-<td>Scott Summers</td>
-<td>Ororo Munroe</td>
+<td>Remy LeBeau</td>
+<td>Jubilation Lee</td>
 </tr>
 <tr>
-<td><img src="../images/cyclops.png" alt="Cyclops Screenshot" width="500"></td>
-<td><img src="../images/storm.png" alt="Storm Screenshot" width="500"></td>
+<td><img src="../images/gambit.png" alt="Gambit Screenshot" width="500"></td>
+<td><img src="../images/jubilee.png" alt="Jubilee Screenshot" width="500"></td>
 </tr>
 </tbody>
 </table>

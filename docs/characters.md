@@ -1,4 +1,3 @@
-# Pick: Vanguards, Strategists, Duelists
-
-[Vanguards](vanguards.md)
-[Duelists](duelists.md)
+## [Vanguards](vanguards.md)
+## [Strategists](strategists.md)
+## [Duelists](duelists.md)

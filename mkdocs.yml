@@ -7,6 +7,5 @@ nav:
   - Home: index.md
   - Characters: characters.md
 
-theme: simple-blog
-
-color_mode: dark
+theme:
+  name: simple-blog

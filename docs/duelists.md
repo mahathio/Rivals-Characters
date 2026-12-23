@@ -29,6 +29,7 @@ List of playable duelists
 <td>Jean Grey</td>
 <td>James "Logan" Howlett</td>
 </tr>
+<tbody>
 <tr>
 <td><img src="../images/jean.png" alt="Phoenix Screenshot" width="500"></td>
 <td><img src="../images/wolverine.png" alt="Wolverine Screenshot" width="500"></td>
